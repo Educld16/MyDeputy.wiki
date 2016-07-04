@@ -1,2 +1,6 @@
-csv:
-id, name, name_party, yes_count, no_count, not_count, absent_count
+csv:<br/>
+id, name, name_party, yes_count, no_count, not_count, absent_count<br/><br/>
+Ex.:<br/>
+0, Закон про люстрацію, Блок Петра Порошенка, 123, 0, 1, 0<br/>
+0, Закон про люстрацію, Опозиційний блок, 20, 1, 5, 7<br/>
+1, Закон про підвищення стипендії, Народний фронт, 0, 100, 20, 3<br/>
