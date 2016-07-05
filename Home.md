@@ -28,8 +28,8 @@ Ex.:<br/>
   a <- rCharts:::Highcharts$new()
   a$chart(type = "column")
   a$title(text = "Recommendation")
-  vcolor<-c("#fff200", "#66fc26", "#00bfa5", "#fea821",
-            "#9bfd71", "#f50057", "#1cf4d9", "#126a7c", "#f4d411")
+ vcolor<-c("#caf2f1", "#a7e5ef", "#66d1e4", "#50cbe0",
+            "#3ac4dc", "#26bdd7", "#22aac1", "#1e97ac", "#1b8496")
  
   vlabels<-c("asd","zxc","vbn","fgh","rty", "rty","qwe","hjk","wer")
  
@@ -66,40 +66,30 @@ Ex.:<br/>
 >l=g(VF,VA,UV)
 
 
->o<-function(mat.matrix){
-  mat<-unname(mat)
+>o<-function(l.matrix){
+  mat<-unname(l)
   
  
-  vcolor<-c("#fff200", "#66fc26", "#00bfa5", "#fea821",
-            "#9bfd71", "#f50057", "#1cf4d9", "#126a7c", "#f4d411")
+ vcolor<-c("#caf2f1", "#a7e5ef", "#66d1e4", "#50cbe0",
+            "#3ac4dc", "#26bdd7", "#22aac1", "#1e97ac", "#1b8496")
  
   vlabels<-c("asd","zxc","vbn","fgh","rty", "rty","qwe","hjk","wer")
   
-  b <- rCharts:::Highcharts$new()
+ b <- rCharts:::Highcharts$new()
   b$chart(type = "column")
   b$title(text = "")
- vcolor<-c("#fff200", "#66fc26", "#00bfa5", "#fea821",
-            "#9bfd71", "#f50057", "#1cf4d9", "#126a7c", "#f4d411")
- 
-  vlabels<-c("asd","zxc","vbn","fgh","rty", "rty","qwe","hjk","wer")
- 
-  b$xAxis(categories = vlabels)
+ vlaws<-c("law 1","law 2","law 3","law 4")
+  b$xAxis(categories = vlaws)
   b$yAxis(title = list(text = "Percent"))
-
-for(i in 1:4){
+len=length(vlabels)
+for(i in 1:len){
   b$series(data = list(
-      list(y = mat[i,1]),
-      list(y = mat[i,2]),
-      list(y = mat[i,3]),
-      list(y = mat[i,4]),
-      list(y = mat[i,5]),
-      list(y = mat[i,6]),
-      list(y = mat[i,7]),
-      list(y = mat[i,8]),
-      list(y = mat[i,9])
-    ), name = 'Law', color=vcolor[i])
+      list(y = mat[1,i]),
+      list(y = mat[2,i]),
+      list(y = mat[3,i]),
+      list(y = mat[4,i])
+    ), name = vlabels[i], color=vcolor[i])
   }
 b}
-
 >o(l)
 ```
